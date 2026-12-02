@@ -12,5 +12,6 @@
         "security.workspace.trust.untrustedFiles": "open",
         "continue.showInlineTip": false,
         "explorer.confirmDragAndDrop": false,
-        "notebook.confirmDeleteRunningCell": false
+        "notebook.confirmDeleteRunningCell": false,
+        "chat.disableAIFeatures": true
 }

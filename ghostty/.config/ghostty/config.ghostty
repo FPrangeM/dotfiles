@@ -1,0 +1,25 @@
+
+# Shell
+command = fish
+
+# Fonte
+font-size = 10
+
+# Tema
+theme = Dracula
+
+# Janela
+window-decoration = server
+background-opacity = 0.9
+window-show-tab-bar = never
+
+window-width = 80
+window-height = 25
+
+# Atalhos
+keybind = ctrl+shift+o=new_split:right
+keybind = ctrl+shift+e=new_split:down
+keybind = ctrl+w=close_surface
+
+# Não perguntar ao fechar um painel
+confirm-close-surface = false
