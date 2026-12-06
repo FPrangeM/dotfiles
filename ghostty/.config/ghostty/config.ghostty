@@ -3,6 +3,7 @@
 command = fish
 
 # Fonte
+font-family = "JetBrainsMono Nerd Font Mono"
 font-size = 10
 
 # Tema
